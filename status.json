@@ -1,0 +1,783 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T20:35:00.018Z",
+  "jobs": [
+    {
+      "id": "rate-limits",
+      "everyMs": 900000,
+      "lastSuccessAt": "2026-12-05T20:32:02.063Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "governance",
+      "everyMs": 600000,
+      "lastSuccessAt": "2026-12-05T20:31:02.803Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "chain-events",
+      "everyMs": 120000,
+      "lastSuccessAt": "2026-12-05T20:34:23.599Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "chain-health",
+      "everyMs": 60000,
+      "lastSuccessAt": "2026-12-05T20:34:43.140Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "anomalies",
+      "everyMs": 120000,
+      "lastSuccessAt": "2026-12-05T20:34:52.882Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "ibc-backing",
+      "everyMs": 86400000,
+      "lastSuccessAt": "2026-12-05T00:55:07.653Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "forum",
+      "everyMs": 300000,
+      "lastSuccessAt": "2026-12-05T20:34:04.386Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "ibc-clients",
+      "everyMs": 21600000,
+      "lastSuccessAt": "2026-12-05T18:25:07.221Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "validators",
+      "everyMs": 600000,
+      "lastSuccessAt": "2026-12-05T20:26:02.288Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "pegs",
+      "everyMs": 600000,
+      "lastSuccessAt": "2026-12-05T20:28:03.421Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "alloys",
+      "everyMs": 1800000,
+      "lastSuccessAt": "2026-12-05T20:07:03.050Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "params",
+      "everyMs": 3600000,
+      "lastSuccessAt": "2026-12-05T20:11:03.988Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "balances",
+      "everyMs": 600000,
+      "lastSuccessAt": "2026-12-05T20:33:32.580Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    },
+    {
+      "id": "contract-sweep",
+      "everyMs": 600000,
+      "lastSuccessAt": "2026-12-05T20:27:31.508Z",
+      "consecutiveFailures": 0,
+      "healthy": true
+    }
+  ],
+  "rateLimits": {
+    "timestamp": "2026-12-05T20:32:01.912Z",
+    "pathCount": 38,
+    "maxUtilizationPct": 73.49,
+    "assets": [
+      {
+        "symbol": "WBTC.eth.axl",
+        "denom": "ibc/D1542AA8762DB13087D8364F3EA6509FD6F009A34F00426AF9E4F9FA85CBBF1F",
+        "quotaName": "WBTC.eth.axl-WEEK-2",
+        "utilizationPct": 73.27,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796843074458447932"
+      },
+      {
+        "symbol": "XRP.xrplevm",
+        "denom": "ibc/46EB46DB30D3BBC6F404A9232C09785F36D40DA05C662A8E295712ECBAFF1609",
+        "quotaName": "XRP.xrplevm-WEEK-1",
+        "utilizationPct": 31.86,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796849417057998029"
+      },
+      {
+        "symbol": "ATONE",
+        "denom": "ibc/BC26A7A805ECD6822719472BCB7842A48EF09DF206182F8F259B2593EB5D23FB",
+        "quotaName": "ATONE-WEEK-2",
+        "utilizationPct": 14.45,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1797354818985221070"
+      },
+      {
+        "symbol": "ETH.axl",
+        "denom": "ibc/EA1D43981D5C9A1C4AAEA9C23BB1D4FA126BA9BC7020A25E0AE4AA841EA25DC5",
+        "quotaName": "ETH.axl-DAY-2",
+        "utilizationPct": 13.56,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796606948719498160"
+      },
+      {
+        "symbol": "ETH.atom",
+        "denom": "ibc/20850C646CDDDC2270E9BBDB08558B5FEE57B647EC6827F41096AABFD8A0471B",
+        "quotaName": "ETH.atom-WEEK-2",
+        "utilizationPct": 13.07,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1797362417114002743"
+      },
+      {
+        "symbol": "USDT.eth.inj",
+        "denom": "ibc/2AD3C64D19ADFBB522CD738B58F421102143F827C1CAFF574A8BF0B81017D53D",
+        "quotaName": "USDT.inj-WEEK-2",
+        "utilizationPct": 4.54,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1797356735376429360"
+      },
+      {
+        "symbol": "ATOM",
+        "denom": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2",
+        "quotaName": "ATOM-DAY-1",
+        "utilizationPct": 3.01,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796507547059221017"
+      },
+      {
+        "symbol": "WBTC",
+        "denom": "factory/osmo1z0qrq605sjgcqpylfl4aa6s90x738j7m58wyatt0tdzflg2ha26q67k743/wbtc",
+        "quotaName": "WBTC-WEEK-1",
+        "utilizationPct": 2.78,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796822589833056912"
+      },
+      {
+        "symbol": "USDT.eth.axl",
+        "denom": "ibc/8242AD24008032E457D2E12D46588FD39FB54FB29680C6C7663D296B383C37C4",
+        "quotaName": "USDT.eth.axl-DAY-2",
+        "utilizationPct": 2.6,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796506926908044238"
+      },
+      {
+        "symbol": "AKT",
+        "denom": "ibc/1480B8FD20AD5FCAE81EA87584D269547DD4D436843C1D20F15E00EB64743EF4",
+        "quotaName": "AKT-DAY-1",
+        "utilizationPct": 1.3,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796527762057568381"
+      },
+      {
+        "symbol": "SOL.wh",
+        "denom": "ibc/1E43D59E565D41FB4E54CA639B838FFD5BCFC20003D330A56CB1396231AA1CBA",
+        "quotaName": "SOL.wh-WEEK-1",
+        "utilizationPct": 0.88,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796899629100407158"
+      },
+      {
+        "symbol": "USDT.kava",
+        "denom": "ibc/4ABBEF4C8926DDDB320AE5188CFD63267ABBCEFC0583E4AE05D6E5AA2401DDAB",
+        "quotaName": "USDT.kava-DAY-2",
+        "utilizationPct": 0.6,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796536633390190398"
+      },
+      {
+        "symbol": "USDC.eth.axl",
+        "denom": "ibc/D189335C6E4A68B513C10AB227BF1C1D38C746766278BA3EEB4FB14124F1D858",
+        "quotaName": "USDC.eth.axl-DAY-1",
+        "utilizationPct": 0.56,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796575234035139782"
+      },
+      {
+        "symbol": "LUNC",
+        "denom": "ibc/0EF15DF2F02480ADE0BB6E85D9EBB5DAEA2836D3860E9F97F9AADE4F57A31AA0",
+        "quotaName": "LUNC-DAY-2",
+        "utilizationPct": 0.25,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796586600138266109"
+      },
+      {
+        "symbol": "INJ",
+        "denom": "ibc/64BA6E31FE887D66C6F8F31C7B1A80C7CA179239677B4088BB55F5EA07DBE273",
+        "quotaName": "INJ-DAY-1",
+        "utilizationPct": 0.23,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796572276693439048"
+      },
+      {
+        "symbol": "USDT",
+        "denom": "factory/osmo1em6xs47hd82806f5cxgyufguxrrc7l0aqx7nzzptjuqgswczk8csavdxek/alloyed/allUSDT",
+        "quotaName": "USDT-WEEK-2",
+        "utilizationPct": 0.08,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1797310522022110418"
+      },
+      {
+        "symbol": "USDC.inj",
+        "denom": "ibc/794C7D7F3B857713878A3A1927251FA6AC1EEE520424C1F6FAFE9BA26D476138",
+        "quotaName": "USDC.inj-DAY-1",
+        "utilizationPct": 0.04,
+        "direction": "in",
+        "bound": "absolute",
+        "periodEnd": "1796584515038142527"
+      },
+      {
+        "symbol": "TIA",
+        "denom": "ibc/D79E7D83AB399BFFF93433E54FAA480C191248FC556924A2A8351AE2638B3877",
+        "quotaName": "TIA-DAY-1",
+        "utilizationPct": 0.04,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796586274423128779"
+      },
+      {
+        "symbol": "USDT.eth.atom",
+        "denom": "ibc/7BC2F718C47C0749791F2612A914C8C39D1A4F533A27AF7285D924D4B617DDA6",
+        "quotaName": "USDT.eth.atom-WEEK-1",
+        "utilizationPct": 0.03,
+        "direction": "in",
+        "bound": "absolute",
+        "periodEnd": "1796934982983356752"
+      },
+      {
+        "symbol": "USDC.noble",
+        "denom": "ibc/498A0751C798A0D9A389AA3691123DADA57DAA4FE165D5C75894505B876BA6E4",
+        "quotaName": "USDC-DAY-1",
+        "utilizationPct": 0.02,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796578012028264459"
+      },
+      {
+        "symbol": "BTC",
+        "denom": "factory/osmo1z6r6qdknhgsc0zeracktgpcxf43j6sekq07nw8sxduc9lg0qjjlqfu25e3/alloyed/allBTC",
+        "quotaName": "BTC-DAY-2",
+        "utilizationPct": 0.01,
+        "direction": "in",
+        "bound": "percentage",
+        "periodEnd": "1796557892326201731"
+      },
+      {
+        "symbol": "OSMO",
+        "denom": "uosmo",
+        "quotaName": "OSMO-WEEK-2",
+        "utilizationPct": 0,
+        "direction": "out",
+        "bound": "percentage",
+        "periodEnd": "1796657230418126027"
+      }
+    ]
+  },
+  "governance": {
+    "active": [],
+    "recent": [
+      {
+        "id": 1069,
+        "title": "Transfer Stride Wind-Down Transmuter Pools to Osmosis Governance",
+        "status": "PROPOSAL_STATUS_PASSED",
+        "tally": {
+          "yesPct": 99.95630008271677,
+          "noPct": 0.008249450032416858,
+          "vetoPct": 0.002012029721003874,
+          "abstainPct": 0.03343843752981753,
+          "turnoutPct": 51.36287514095142,
+          "quorumPct": 30,
+          "outlook": "passing"
+        }
+      },
+      {
+        "id": 1068,
+        "title": "Store Bluechip creator-pool contract (native-threshold build, 2 of 2)",
+        "status": "PROPOSAL_STATUS_REJECTED",
+        "tally": {
+          "yesPct": 15.664979533683788,
+          "noPct": 33.7336882516163,
+          "vetoPct": 0.027054964947800488,
+          "abstainPct": 50.57427724975212,
+          "turnoutPct": 85.67377737332244,
+          "quorumPct": 30,
+          "outlook": "rejected"
+        }
+      },
+      {
+        "id": 1067,
+        "title": "CosmWasm Pinning Update - November 2026",
+        "status": "PROPOSAL_STATUS_PASSED",
+        "tally": {
+          "yesPct": 99.94353646861592,
+          "noPct": 0.0013639701459816904,
+          "vetoPct": 0.0001705907421721597,
+          "abstainPct": 0.054928970495933725,
+          "turnoutPct": 86.6077327626813,
+          "quorumPct": 30,
+          "outlook": "passing"
+        }
+      },
+      {
+        "id": 1066,
+        "title": "Signal a 10% Minimum Validator Commission",
+        "status": "PROPOSAL_STATUS_PASSED",
+        "tally": {
+          "yesPct": 69.15848155330015,
+          "noPct": 0.5016704600957383,
+          "vetoPct": 0.030569724640777094,
+          "abstainPct": 30.30927826196334,
+          "turnoutPct": 86.57358290971179,
+          "quorumPct": 30,
+          "outlook": "passing"
+        }
+      },
+      {
+        "id": 1065,
+        "title": "Recover IBC Client: Osmosis ↔ MANTRA (07-tendermint-3297)",
+        "status": "PROPOSAL_STATUS_FAILED",
+        "tally": {
+          "yesPct": 93.87078045436948,
+          "noPct": 0.0012147557429008442,
+          "vetoPct": 0.015778238412472608,
+          "abstainPct": 6.112226551475138,
+          "turnoutPct": 89.06346222242382,
+          "quorumPct": 30,
+          "outlook": "passing"
+        }
+      }
+    ]
+  },
+  "subdaos": [
+    {
+      "dao": "IBC Rate Limit Controller",
+      "url": "https://daodao.zone/dao/osmo186stuv8d8wt38a7n3mfldmjw34u0srq2p7sjhz84sdv38nefua0s0ysu5l/proposals/A95",
+      "ref": "A95",
+      "title": "Restore cbBTC.axl limits after the BTC transfer [HOLD]",
+      "status": "passed",
+      "expiresAt": "2026-11-04T09:13:49.023Z"
+    },
+    {
+      "dao": "IBC Rate Limit Controller",
+      "url": "https://daodao.zone/dao/osmo186stuv8d8wt38a7n3mfldmjw34u0srq2p7sjhz84sdv38nefua0s0ysu5l/proposals/A96",
+      "ref": "A96",
+      "title": "Restore WBTC.eth.axl limits after the BTC transfer [HOLD]",
+      "status": "passed",
+      "expiresAt": "2026-11-04T09:14:23.407Z"
+    },
+    {
+      "dao": "IBC Rate Limit Controller",
+      "url": "https://daodao.zone/dao/osmo186stuv8d8wt38a7n3mfldmjw34u0srq2p7sjhz84sdv38nefua0s0ysu5l/proposals/A97",
+      "ref": "A97",
+      "title": "Restore WBTC.eth.atom limits after the BTC transfer [HOLD]",
+      "status": "passed",
+      "expiresAt": "2026-11-04T09:14:46.066Z"
+    },
+    {
+      "dao": "Protocol Fee Controller",
+      "url": "https://daodao.zone/dao/osmo162wk8qc3w5s9hfs8dm76wrqnk6fjmsez2t4kk6zyugmrlzgds8sqfesmlm/proposals/A84",
+      "ref": "A84",
+      "title": "Add taker fee reduction for hATOM/ATOM",
+      "status": "open",
+      "expiresAt": "2026-12-07T13:15:26.302Z"
+    }
+  ],
+  "forum": [
+    {
+      "title": "BlueChip Creator Token and Pool Launch Pad",
+      "url": "https://forum.osmosis.zone/t/bluechip-creator-token-and-pool-launch-pad/4299",
+      "category": "General",
+      "createdAt": "2026-11-24T13:34:11.802Z"
+    },
+    {
+      "title": "Moving tokens between Osmosis and an exchange: the IBC step people miss",
+      "url": "https://forum.osmosis.zone/t/moving-tokens-between-osmosis-and-an-exchange-the-ibc-step-people-miss/4298",
+      "category": "General",
+      "createdAt": "2026-11-22T13:12:54.167Z"
+    },
+    {
+      "title": "Unable to redeem allLINK (Pool #1971) — Transmuter contract shows 0 assets",
+      "url": "https://forum.osmosis.zone/t/unable-to-redeem-alllink-pool-1971-transmuter-contract-shows-0-assets/4292",
+      "category": "Proposal Discussion › Alloyed Assets",
+      "createdAt": "2026-11-17T23:18:47.048Z"
+    },
+    {
+      "title": "Transfer Stride Wind-Down Transmuter Pools to Osmosis Governance",
+      "url": "https://forum.osmosis.zone/t/transfer-stride-wind-down-transmuter-pools-to-osmosis-governance/4287",
+      "category": "Proposal Discussion › DApps / Tooling",
+      "createdAt": "2026-11-16T11:28:33.798Z"
+    },
+    {
+      "title": "Alloyed BTC: Remove WBTC Static Limit",
+      "url": "https://forum.osmosis.zone/t/alloyed-btc-remove-wbtc-static-limit/4272",
+      "category": "Proposal Discussion › Alloyed Assets",
+      "createdAt": "2026-11-06T12:22:06.361Z"
+    },
+    {
+      "title": "Recover expired IBC client 07-tendermint-1808 (Osmosis <> Carbon)",
+      "url": "https://forum.osmosis.zone/t/recover-expired-ibc-client-07-tendermint-1808-osmosis-carbon/4210",
+      "category": "Proposal Discussion",
+      "createdAt": "2026-11-04T09:33:55.893Z"
+    },
+    {
+      "title": "CosmWasm Pinning Update - November 2026",
+      "url": "https://forum.osmosis.zone/t/cosmwasm-pinning-update-november-2026/4200",
+      "category": "Proposal Discussion › DApps / Tooling",
+      "createdAt": "2026-11-03T14:18:46.039Z"
+    },
+    {
+      "title": "Store Bluechip creator-pool contract, Got rid of Pyth Oracle",
+      "url": "https://forum.osmosis.zone/t/store-bluechip-creator-pool-contract-got-rid-of-pyth-oracle/4193",
+      "category": "Proposal Discussion › DApps / Tooling",
+      "createdAt": "2026-11-01T22:06:11.762Z"
+    }
+  ],
+  "ibcClients": [
+    {
+      "usedPct": 73,
+      "clientId": "07-tendermint-3778",
+      "chainId": "xpex-2",
+      "channels": "channel-111110",
+      "symbols": "XPX.xpex",
+      "status": "Active",
+      "expiresAt": "2026-12-09T11:55:37.792Z",
+      "level": "ok"
+    },
+    {
+      "usedPct": 78,
+      "clientId": "07-tendermint-1745",
+      "chainId": "sommelier-3",
+      "channels": "channel-165",
+      "symbols": "SOMM",
+      "status": "Active",
+      "expiresAt": "2026-12-10T00:24:51.405Z",
+      "level": "expiring"
+    }
+  ],
+  "validatorsAtRisk": [],
+  "pegs": [
+    {
+      "group": "USD stables",
+      "symbol": "USDC.noble",
+      "anchor": "USDC",
+      "price": 1,
+      "deviationPct": 0,
+      "cause": null
+    },
+    {
+      "group": "USD stables",
+      "symbol": "USDC.inj",
+      "anchor": "USDC",
+      "price": 1,
+      "deviationPct": 0,
+      "cause": null
+    },
+    {
+      "group": "USD stables",
+      "symbol": "USDC.eth.axl",
+      "anchor": "USDC",
+      "price": 1,
+      "deviationPct": 0,
+      "cause": null
+    },
+    {
+      "group": "USD stables",
+      "symbol": "USDT",
+      "anchor": "USDC",
+      "price": 0.9980337094,
+      "deviationPct": -0.19662905999999758,
+      "cause": null
+    },
+    {
+      "group": "USD stables",
+      "symbol": "USDT.kava",
+      "anchor": "USDC",
+      "price": 0.9804582068,
+      "deviationPct": -1.9541793200000046,
+      "cause": {
+        "kind": "thin",
+        "smallDeviationPct": -0.29843299999999795
+      }
+    },
+    {
+      "group": "USD stables",
+      "symbol": "USDT.eth.axl",
+      "anchor": "USDC",
+      "price": 0.9980337094,
+      "deviationPct": -0.19662905999999758,
+      "cause": null
+    },
+    {
+      "group": "BTC",
+      "symbol": "WBTC",
+      "anchor": "BTC",
+      "price": 43329.033359075554,
+      "deviationPct": 0,
+      "cause": null
+    },
+    {
+      "group": "BTC",
+      "symbol": "WBTC.eth.axl",
+      "anchor": "BTC",
+      "price": 43329.033359075554,
+      "deviationPct": 0,
+      "cause": null
+    },
+    {
+      "group": "BTC",
+      "symbol": "cbBTC.axl",
+      "anchor": "BTC",
+      "price": 43329.033359075554,
+      "deviationPct": 0,
+      "cause": null
+    }
+  ],
+  "alloyLimits": [
+    {
+      "alloy": "allUSDT",
+      "denom": "ibc/2AD3C64D19ADFBB522CD738B58F421102143F827C1CAFF574A8BF0B81017D53D",
+      "symbol": "USDT.eth.inj",
+      "sharePct": 74.80675361048131,
+      "limitPct": 75
+    }
+  ],
+  "chain": {
+    "halted": false,
+    "haltSince": null,
+    "recentEvents": [
+      {
+        "feed": "liquidity",
+        "kind": "cl_deposit",
+        "height": 77063323,
+        "txHash": "24F597D2571C69CF0B9EAA416CD474B56436B5D0F2587F42C31D72579D0C6446",
+        "summary": "Liquidity deposit of 34% from pool #3505 (USDC / ATOM), ~$31,973",
+        "at": "2026-12-05T17:02:24.941Z"
+      },
+      {
+        "feed": "liquidity",
+        "kind": "cl_deposit",
+        "height": 77023117,
+        "txHash": "A10D9445F5B448CE06574A2F185B1A18A2109F02434745CE232EEE9140F9C7A7",
+        "summary": "Liquidity deposit of 57% from pool #3505 (USDC / ATOM), ~$56,305",
+        "at": "2026-12-05T07:16:25.216Z"
+      },
+      {
+        "feed": "liquidity",
+        "kind": "cl_withdraw",
+        "height": 77022322,
+        "txHash": "1C090356478990D5391FE38FE7921638783A537F231614A9563A730B87F55484",
+        "summary": "Liquidity withdrawal of 33% from pool #3505 (USDC / ATOM), ~$49,182",
+        "at": "2026-12-05T07:04:24.439Z"
+      },
+      {
+        "feed": "ibc-flows",
+        "kind": "ibc_out",
+        "height": 77014505,
+        "txHash": "E3A000086082AEC079BCCCDA346B15691022A8FF2AB5E9CD3FAAEA751142231B",
+        "summary": "IBC out to axelar-dojo-1: 9 cbBTC.axl (~$398,992)",
+        "at": "2026-12-05T04:56:22.854Z"
+      },
+      {
+        "feed": "ibc-flows",
+        "kind": "ibc_in",
+        "height": 77013866,
+        "txHash": "9C4D96C42B91B96F0F02EFB03BD7CE3F1E9915FDC71E136E5BE2CBC1DB10C63B",
+        "summary": "IBC in from axelar-dojo-1: 10 WBTC.eth.axl (~$445,535)",
+        "at": "2026-12-05T04:46:23.242Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 77001366,
+        "txHash": "23368020E48FCFFF74C4FC4947C03D4116E638424DB0495E53848D2FC21D26D8",
+        "summary": "New Concentrated liquidity pool #3735: hATOM / ATOM",
+        "at": "2026-12-05T01:44:25.116Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76992574,
+        "txHash": "78DF5551CFE6820436F8A7D5323B34011B024019EA27F1B430545229FFF11564",
+        "summary": "New Orderbook 2.0.0 pool #3734: ETH.axl / USDC",
+        "at": "2026-12-04T23:38:24.530Z"
+      },
+      {
+        "feed": "incentives",
+        "kind": "gauge_created",
+        "height": 76981302,
+        "txHash": "E2481F01B1868258F521B719CC8A226EB6447CCCF9FA26D2D1209859FC3E85C9",
+        "summary": "New gauge #41417: 1,000 OSMO to MEDAS / OSMO (pool #2333), ~$1/day",
+        "at": "2026-12-04T20:54:24.739Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76968144,
+        "txHash": "E9CEE8CD75F9D40B69468C005A6808A278A16509ADFD896364184F85D560C730",
+        "summary": "New Orderbook 2.0.0 pool #3733: NLS / USDC",
+        "at": "2026-12-04T17:50:25.777Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76941094,
+        "txHash": "2C7CED39943690D001B0DCF3FC7FC66A8AC1986B6BD65DFA4AB76B09184C036B",
+        "summary": "New Concentrated liquidity pool #3732: liATOM / ATOM",
+        "at": "2026-12-04T11:36:25.568Z"
+      },
+      {
+        "feed": "incentives",
+        "kind": "gauge_created",
+        "height": 76924137,
+        "txHash": "F8CD9ADC5B5E2A7810B061922ECF6A23D51B4A994BF563725D765BD5DC203FED",
+        "summary": "New gauge #41415: 1,000 OSMO to MEDAS / OSMO (pool #2333), ~$1/day",
+        "at": "2026-12-04T07:44:26.870Z"
+      },
+      {
+        "feed": "staking",
+        "kind": "unbond",
+        "height": 76907819,
+        "txHash": "997EE4FAE43F7572D8AFD4C908D557E72D98A17C736DCF11731DFCAD80678BA4",
+        "summary": "Undelegation of 1,000,000.513749 OSMO (0.95% of bonded stake)",
+        "at": "2026-12-04T04:02:25.791Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76861157,
+        "txHash": "7F22F798EDDCB355BE45B535AB1678B8C94D3D0961680107A8E5F31BC24718E6",
+        "summary": "New Orderbook 2.0.0 pool #3731: BLD / USDC",
+        "at": "2026-12-03T17:22:22.826Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76744297,
+        "txHash": "4C6EC7D6A2A1CB82B8C9A8CCD2555D238DF43A3FCF7B01DE463FCF704D7B2A83",
+        "summary": "New Orderbook 2.0.0 pool #3730: ARKH / USDC",
+        "at": "2026-12-02T13:36:26.535Z"
+      },
+      {
+        "feed": "tokens",
+        "kind": "denom_burn",
+        "height": 76712679,
+        "txHash": "42D5048A18DEB41EF504807E6896A704C00C51C50AE52C0462FF0060C58C59ED",
+        "summary": "20 WBTC burned (43.52% of supply)",
+        "at": "2026-12-02T05:30:23.872Z"
+      },
+      {
+        "feed": "ibc-flows",
+        "kind": "ibc_in",
+        "height": 76703279,
+        "txHash": "C46C9C5AE00EDA8658E4DAA7DE27E0B8610EAB868CCF7DEF6905B490EDF85662",
+        "summary": "IBC in from axelar-dojo-1: 19.85 cbBTC.axl (~$1.18M)",
+        "at": "2026-12-02T03:04:26.074Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76561917,
+        "txHash": "03DF8EC10095DA676ADFBAA903A62CDCA121773B0BE1D3C655D9A1B212A03D21",
+        "summary": "New Concentrated liquidity pool #3729: USDC / CROWDP",
+        "at": "2026-11-30T14:52:26.118Z"
+      },
+      {
+        "feed": "contracts",
+        "kind": "migrate",
+        "height": 76474568,
+        "txHash": "6DE06E0469DEF186BC3B943C0C759301C7FDDD3A608EC2685414950543F0F081",
+        "summary": "Contract osmo1hvl5kj4xzdj4udxjv2dzk2zfqhzkd9afqygwq3t84tn53e0250zqrltj48 migrated to code 1887",
+        "at": "2026-11-29T16:30:24.502Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76451179,
+        "txHash": "80B5F91DF5CD30F2AE96336E843E60AEC73DEDB4BAA21CFD763AAEC3DB77C1C0",
+        "summary": "New Orderbook 2.0.0 pool #3728: LABS / USDC",
+        "at": "2026-11-29T10:28:22.758Z"
+      },
+      {
+        "feed": "liquidity",
+        "kind": "cl_deposit",
+        "height": 76203755,
+        "txHash": "2138B7E2B3F6E2C3D7098EA998156E06B5147537B430EABC6F2942F5B04D1832",
+        "summary": "Liquidity deposit of 32% from pool #3543 (USDC / GNOD), ~$35,832",
+        "at": "2026-11-26T18:42:21.907Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76190075,
+        "txHash": "788CED3F20B5D6249A59EDB707A8D240495F84823780C4F12BB99562DFB7B192",
+        "summary": "New Concentrated liquidity pool #3727: INJ / OSMO",
+        "at": "2026-11-26T14:58:24.599Z"
+      },
+      {
+        "feed": "liquidity",
+        "kind": "cl_deposit",
+        "height": 76109092,
+        "txHash": "EDBA40A8752732B81BC7470804668B1D13446661A2958FB73AE2595A11C99CAE",
+        "summary": "Liquidity deposit of 63% from pool #3543 (USDC / GNOD), ~$46,986",
+        "at": "2026-11-25T18:10:24.368Z"
+      },
+      {
+        "feed": "ibc-flows",
+        "kind": "ibc_out",
+        "height": 76094291,
+        "txHash": "46B5DFD3277803733027C10C68FDB47C2279D2F642ED21B38EC0BD9AA6942770",
+        "summary": "IBC passthrough noble-1 → injective-1: 250,000 USDC.noble in, 250,000 USDC.inj out (~$250,000)",
+        "at": "2026-11-25T14:28:40.298Z"
+      },
+      {
+        "feed": "pools",
+        "kind": "pool_created",
+        "height": 76008362,
+        "txHash": "BDCEE914DC3F0112373B6296077C146CEC256FDD71942D1A38AA83B564562C25",
+        "summary": "New Balancer pool #3726: USDC / unlisted",
+        "at": "2026-11-24T15:36:26.899Z"
+      },
+      {
+        "feed": "liquidity",
+        "kind": "cl_withdraw",
+        "height": 75941933,
+        "txHash": "26D04F99D20F8862C3BC6D8005D96BAC81DB3FB393769092A20E50D50D41E870",
+        "summary": "Liquidity withdrawal of 46% from pool #3505 (USDC / ATOM), ~$105,648",
+        "at": "2026-11-23T22:16:25.625Z"
+      }
+    ]
+  }
+}
